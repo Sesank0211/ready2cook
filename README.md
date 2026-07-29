@@ -166,9 +166,9 @@ All generated code was reviewed, understood, and verified by the developer befor
 
 ## Time Spent
 
-Approximately **\_\_\_ hours**.
+Approximately ** 1 hour**.
 
-*(Fill in your actual time before submitting.)*
+
 
 ---
 
